@@ -1,0 +1,12 @@
+[package]
+name = "goodgosh-ad-margin"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Return-adjusted break-even CPA and profit targets for ecommerce"
+license = "Apache-2.0"
+homepage = "https://goodgosh.studio/return-adjusted-ad-budget/"
+repository = "https://github.com/markus553/goodgosh-ad-margin-rust"
+readme = "README.md"
+keywords = ["ecommerce", "advertising", "cpa", "roas"]
+include = ["Cargo.toml", "src/**", "examples/**", "README.md", "LICENSE"]
